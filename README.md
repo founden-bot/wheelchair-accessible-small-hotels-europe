@@ -74,3 +74,9 @@ Boutiqo read each hotel's own website and did not inspect properties on site. We
 ## License
 
 Data compiled by Boutiqo (https://boutiqo.co). Free to cite and reuse with attribution to Boutiqo.
+
+## Companion 2027 European Hotel Extra-Cost & Event Room Guides
+
+- **European Hotel Weekend Extra-Cost Map (25 cities + 42-city CSV):** [Interactive map](https://boutiqo.co/hotel-weekend-costs) | [CSV](https://boutiqo.co/hotel-weekend-costs/data.csv)
+- **Six Nations 2027 (all 15 match weekends):** [Full 15-match table & open stays](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend)
+- **2027 Total Solar Eclipse in Spain (Aug 2):** [26-town totality & room table](https://boutiqo.co/events/solar-eclipse-2027-spain)
