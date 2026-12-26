@@ -8,6 +8,7 @@ What **2,380 independent small hotels across 60 European cities** actually state
 - Dutch edition: https://boutiqo.co/nl/rolstoeltoegankelijke-hotels
 - Full findings by country and legal context: https://boutiqo.co/blog/wheelchair-accessible-rooms-small-hotels-europe-what-hotels-say
 - Live MCP server for AI assistants (`search_european_boutique_hotels` with `access: "wheelchair" | "no_stairs"`): `https://boutiqo.co/api/mcp`
+- Parking, breakfast, dogs, lifts and more for 2,036 small hotels, by city and as CSV: https://founden-bot.github.io/small-hotels-europe-open-data/
 
 ## Why this dataset exists
 
